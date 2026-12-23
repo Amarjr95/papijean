@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grande Célébration 2027 &amp; Joyeux Anniversaire Papi</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts : Élégance serif, grande lisibilité & écriture manuscrite tendre -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <!-- Configuration Tailwind personnalisée -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+            classic: ['Cormorant Garamond', 'Georgia', 'serif'],
+            hand: ['Caveat', 'cursive'],
+          },
+          colors: {
+            midnight: {
+              950: '#060A17',
+              900: '#0B1228',
+              800: '#131E3D',
+              700: '#1C2B54',
+            },
+            champagne: {
+              50: '#FDFBF6',
+              100: '#FAF4E6',
+              200: '#F3E5C3',
+              300: '#E8CE92',
+            },
+            gold: {
+              light: '#FDE68A',
+              DEFAULT: '#D4A23C',
+              dark: '#9E741E',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Fond étoilé subtil et chaleureux */
+    .starry-bg {
+      background-color: #060A17;
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(212, 162, 60, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 80% 15%, rgba(251, 191, 36, 0.09) 0%, transparent 40%),
+        radial-gradient(circle at 50% 80%, rgba(30, 58, 138, 0.25) 0%, transparent 55%);
+    }
+
+    .stars-pattern {
+      background-image:
+        radial-gradient(#FDE68A 1.1px, transparent 1.1px),
+        radial-gradient(#F59E0B 0.9px, transparent 0.9px),
+        radial-gradient(#FFFFFF 0.8px, transparent 0.8px);
+      background-size: 70px 70px, 110px 110px, 155px 155px;
+      background-position: 0 0, 28px 36px, 60px 15px;
+    }
+
+    /* Animation douce d'apparition d'onglet */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .tab-fade {
+      animation: fadeSlideUp 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Ondes sonores animées du lecteur musical */
+    @keyframes equalizerBounce {
+      0%, 100% { transform: scaleY(0.3); }
+      50% { transform: scaleY(1); }
+    }
+    .eq-bar {
+      transform-origin: bottom;
+      animation: equalizerBounce 0.8s ease-in-out infinite;
+    }
+    .eq-bar:nth-child(2) { animation-delay: 0.18s; }
+    .eq-bar:nth-child(3) { animation-delay: 0.35s; }
+    .eq-bar:nth-child(4) { animation-delay: 0.12s; }
+
+    /* Flammes animées du gâteau */
+    @keyframes candleFlicker {
+      0%, 100% {
+        transform: scale(1) rotate(-2deg);
+        opacity: 0.95;
+      }
+      50% {
+        transform: scale(1.13, 0.92) rotate(3deg);
+        opacity: 1;
+      }
+    }
+    .flame-active {
+      animation: candleFlicker 0.65s ease-in-out infinite;
+    }
+
+    /* Fumée douce après avoir soufflé les bougies */
+    @keyframes smokeRise {
+      0% {
+        opacity: 0.8;
+        transform: translateY(0) scale(0.8);
+      }
+      100% {
+        opacity: 0;
+        transform: translateY(-28px) scale(1.6);
+      }
+    }
+    .smoke-puff {
+      animation: smokeRise 1.5s ease-out forwards;
+    }
+
+    /* Cartes Polaroid inclinées qui se redressent avec élégance */
+    .polaroid-card {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+    .polaroid-card:hover {
+      transform: rotate(0deg) translateY(-8px) scale(1.02) !important;
+      box-shadow: 0 24px 42px -12px rgba(0, 0, 0, 0.55);
+    }
+  </style>
+</head>
+
+<body class="starry-bg text-champagne-50 min-h-screen antialiased selection:bg-amber-300 selection:text-midnight-950 relative overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- 🔧 CONFIGURATION RAPIDE (SURNOM, ÂGE, ANNÉE)                          -->
+  <!-- Modifiez simplement les valeurs ci-dessous si besoin !                -->
+  <!-- ===================================================================== -->
+  <script>
+    window.CELEBRATION_CONFIG = {
+      surnomPapi: "Papi",          // Ex: "Papi", "Papi Jean", "Grand-Père"
+      agePapi: "80 ans",           // Ex: "80 ans", "82 ans"
+      annee: "2027",               // Année célébrée
+      signatureCarte: "Toute ta famille qui t'aime très fort"
+    };
+  </script>
+
+  <!-- ===================================================================== -->
+  <!-- 🎵 OPTION FICHIER MP3 PERSONNALISÉ (FACULTATIF)                       -->
+  <!-- Par défaut, le bouton joue immédiatement une vraie mélodie boîte à    -->
+  <!-- musique / piano doux de "Happy Birthday" sans aucun fichier externe.  -->
+  <!-- Si vous souhaitez utiliser votre propre fichier MP3 à la place :      -->
+  <!-- 1. Placez votre fichier (ex: musique.mp3) à côté de index.html        -->
+  <!-- 2. Mettez src="musique.mp3" dans la balise <audio> ci-dessous         -->
+  <!-- ===================================================================== -->
+  <audio id="custom-birthday-mp3" src="" preload="auto" loop></audio>
+
+  <!-- Canvas plein écran pour les feux d'artifice & étincelles dorées -->
+  <canvas id="fireworks-canvas" class="pointer-events-none fixed inset-0 z-40 w-full h-full"></canvas>
+
+  <!-- Arrière-plan d'étoiles fixes -->
+  <div aria-hidden="true" class="stars-pattern pointer-events-none fixed inset-0 opacity-45 z-0"></div>
+
+
+  <!-- ===================================================================== -->
+  <!-- BARRE SUPÉRIEURE : LECTEUR MUSICAL HAPPY BIRTHDAY                     -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-30 backdrop-blur-md bg-midnight-950/85 border-b border-amber-300/20 shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
+
+      <!-- Petit titre festif -->
+      <div class="flex items-center gap-2.5 text-center sm:text-left">
+        <span class="text-2xl" aria-hidden="true">✨</span>
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-amber-300 font-semibold">
+            Édition Spéciale <span class="cfg-year">2027</span>
+          </p>
+          <p class="font-serif text-base sm:text-lg text-white font-semibold">
+            Bonne Année &amp; Joyeux Anniversaire <span class="text-amber-300 cfg-name">Papi</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Bouton Lecteur Musical "Joyeux Anniversaire" -->
+      <button
+        type="button"
+        id="music-toggle-btn"
+        onclick="toggleBirthdayMusic()"
+        class="group inline-flex items-center gap-3 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 text-midnight-950 font-bold text-sm sm:text-base shadow-md shadow-amber-500/20 hover:brightness-105 active:scale-95 transition"
+      >
+        <span id="music-btn-label">🎵 Écouter Joyeux Anniversaire</span>
+
+        <!-- Animation d'ondes sonores (visible pendant la lecture) -->
+        <span id="music-equalizer" class="hidden items-end gap-0.5 h-4 px-1" aria-hidden="true">
+          <span class="eq-bar w-1 h-full bg-midnight-950 rounded-full"></span>
+          <span class="eq-bar w-1 h-full bg-midnight-950 rounded-full"></span>
+          <span class="eq-bar w-1 h-full bg-midnight-950 rounded-full"></span>
+          <span class="eq-bar w-1 h-full bg-midnight-950 rounded-full"></span>
+        </span>
+      </button>
+
+    </div>
+  </header>
+
+
+  <!-- ===================================================================== -->
+  <!-- EN-TÊTE HÉRO & NAVIGATION À 2 ONGLETS                                 -->
+  <!-- ===================================================================== -->
+  <section class="relative z-10 max-w-5xl mx-auto px-4 sm:px-8 pt-10 sm:pt-14 pb-6 text-center">
+
+    <!-- Badge doré -->
+    <div class="inline-flex flex-wrap items-center justify-center gap-2 px-5 py-2 rounded-full bg-amber-400/15 border border-amber-300/40 text-amber-200 text-sm sm:text-base font-semibold mb-6 shadow-sm">
+      <span>🎆 Grande Célébration Spéciale <span class="cfg-year">2027</span></span>
+      <span class="text-amber-400">•</span>
+      <span>🎂 <span class="cfg-age">80 ans</span></span>
+    </div>
+
+    <!-- Grand Titre très lisible -->
+    <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight tracking-tight">
+      Merveilleuse Année <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-yellow-200 cfg-year">2027</span><br />
+      &amp; Joyeux Anniversaire <span class="text-amber-300 cfg-name">Papi</span> !
+    </h1>
+
+    <p class="mt-5 max-w-2xl mx-auto text-lg sm:text-2xl text-champagne-100/90 leading-relaxed">
+      Les étoiles brillent deux fois plus fort pour célébrer cette nouvelle année et fêter l’anniversaire de notre <span class="font-semibold text-amber-300 cfg-name">Papi</span> adoré.
+    </p>
+
+    <!-- Navigation claire à 2 grands onglets -->
+    <nav aria-label="Sections de la célébration" class="mt-9 max-w-2xl mx-auto bg-midnight-900/90 p-2 rounded-3xl border border-amber-300/30 shadow-xl flex flex-col sm:flex-row gap-2">
+      <button
+        type="button"
+        id="nav-tab-1"
+        onclick="switchMainTab(1)"
+        class="flex-1 py-3.5 px-5 rounded-2xl font-bold text-base sm:text-lg transition-all duration-200 bg-gradient-to-r from-amber-400 to-yellow-300 text-midnight-950 shadow-md"
+      >
+        🎉 Grande Célébration &amp; Petits Mots
+      </button>
+
+      <button
+        type="button"
+        id="nav-tab-2"
+        onclick="switchMainTab(2)"
+        class="flex-1 py-3.5 px-5 rounded-2xl font-bold text-base sm:text-lg transition-all duration-200 text-champagne-100 hover:bg-white/10"
+      >
+        📸 Carte Postale &amp; Nos Souvenirs
+      </button>
+    </nav>
+  </section>
+
+
+  <!-- ===================================================================== -->
+  <!-- ONGLET 1 : GRANDE CÉLÉBRATION & MUR DES PETITS MOTS                   -->
+  <!-- ===================================================================== -->
+  <main id="panel-tab-1" class="relative z-10 tab-fade pb-20">
+
+    <!-- 1. Gâteau d'anniversaire interactif & Feux d'artifice -->
+    <section class="max-w-4xl mx-auto px-4 sm:px-8 py-6">
+      <div class="bg-midnight-800/85 backdrop-blur-md border border-amber-300/30 rounded-3xl p-6 sm:p-10 shadow-2xl text-center">
+
+        <p class="text-amber-200 text-lg sm:text-xl font-medium mb-3">
+          ✨ Fais un beau vœu pour tes <strong class="text-amber-300 cfg-age">80 ans</strong> et souffle les bougies :
+        </p>
+
+        <!-- Gâteau SVG animé (cliquable directement aussi) -->
+        <div
+          onclick="blowCandlesAndCelebrate()"
+          title="Cliquer pour souffler les bougies"
+          class="cursor-pointer mx-auto max-w-xs sm:max-w-sm my-2 select-none group"
+        >
+          <svg viewBox="0 0 320 215" class="w-full h-auto drop-shadow-xl group-hover:scale-[1.02] transition-transform" role="img" aria-label="Gâteau d'anniversaire illuminé pour Papi">
+            <!-- Plateau doré -->
+            <ellipse cx="160" cy="192" rx="128" ry="14" fill="#D4A23C" opacity="0.9"/>
+
+            <!-- Étage du bas -->
+            <rect x="62" y="124" width="196" height="64" rx="16" fill="#FDE68A" stroke="#D97706" stroke-width="3"/>
+            <path d="M62 142 Q88 158 114 142 T164 142 T214 142 T258 142" fill="none" stroke="#FFFBEB" stroke-width="6" stroke-linecap="round"/>
+
+            <!-- Étage du haut -->
+            <rect x="94" y="78" width="132" height="50" rx="14" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+            <path d="M94 95 Q117 109 140 95 T186 95 T226 95" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+
+            <!-- Médaillon 2027 sur le gâteau -->
+            <rect x="118" y="148" width="84" height="28" rx="14" fill="#0B1228" stroke="#FBBF24" stroke-width="1.5"/>
+            <text x="160" y="167" text-anchor="middle" fill="#FDE68A" font-family="Inter, sans-serif" font-weight="800" font-size="14">✨ 2027 ✨</text>
+
+            <!-- 3 Bougies dorées -->
+            <g>
+              <rect x="118" y="44" width="12" height="34" rx="4" fill="#F59E0B"/>
+              <rect x="154" y="38" width="12" height="40" rx="4" fill="#FBBF24"/>
+              <rect x="190" y="44" width="12" height="34" rx="4" fill="#F59E0B"/>
+            </g>
+
+            <!-- Flammes vivantes -->
+            <g id="cake-flames">
+              <g class="flame-active" style="transform-origin: 124px 42px;">
+                <path d="M124 17 C132 28 132 38 124 42 C116 38 116 28 124 17 Z" fill="#F97316"/>
+                <circle cx="124" cy="35" r="4.2" fill="#FEF08A"/>
+              </g>
+              <g class="flame-active" style="transform-origin: 160px 36px; animation-delay: 0.2s;">
+                <path d="M160 10 C169 22 169 32 160 36 C151 32 151 22 160 10 Z" fill="#F97316"/>
+                <circle cx="160" cy="28" r="4.8" fill="#FEF08A"/>
+              </g>
+              <g class="flame-active" style="transform-origin: 196px 42px; animation-delay: 0.35s;">
+                <path d="M196 17 C204 28 204 38 196 42 C188 38 188 28 196 17 Z" fill="#F97316"/>
+                <circle cx="196" cy="35" r="4.2" fill="#FEF08A"/>
+              </g>
+            </g>
+
+            <!-- Volutes de fumée au souffle -->
+            <g id="cake-smoke" class="hidden">
+              <circle cx="124" cy="32" r="5" fill="#E2E8F0" class="smoke-puff"/>
+              <circle cx="160" cy="25" r="6" fill="#E2E8F0" class="smoke-puff"/>
+              <circle cx="196" cy="32" r="5" fill="#E2E8F0" class="smoke-puff"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Boutons Souffler / Rallumer -->
+        <div class="mt-4 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+          <button
+            type="button"
+            id="blow-btn"
+            onclick="blowCandlesAndCelebrate()"
+            class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 text-midnight-950 font-extrabold text-lg sm:text-xl shadow-lg shadow-amber-500/25 hover:brightness-105 active:scale-[0.98] transition"
+          >
+            🎂 Souffler les bougies &amp; Lancer les feux !
+          </button>
+
+          <button
+            type="button"
+            id="relight-btn"
+            onclick="relightCandles()"
+            class="hidden w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-amber-300/40 text-amber-200 font-semibold text-base sm:text-lg transition"
+          >
+            🕯️ Rallumer les bougies
+          </button>
+        </div>
+
+        <!-- Message surprise révélé après avoir soufflé -->
+        <div id="wish-revealed-banner" class="hidden mt-7 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-amber-400/20 via-amber-300/10 to-transparent border border-amber-300/50">
+          <div class="text-3xl sm:text-4xl mb-2">🥳🎆🥂</div>
+          <h2 class="font-serif text-2xl sm:text-3xl text-amber-200 font-bold">
+            Joyeux Anniversaire <span class="cfg-name">Papi</span> &amp; Vive <span class="cfg-year">2027</span> !
+          </h2>
+          <p class="mt-3 text-lg sm:text-xl text-champagne-50 leading-relaxed max-w-2xl mx-auto">
+            Toute la famille lève son verre à ta santé pour tes <strong class="text-amber-300 cfg-age">80 ans</strong> ! Que cette nouvelle année t’apporte douceur, joie, belles promenades et plein de moments heureux entouré de nous tous.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 2. Section Livre d'Or : Le Mur des Petits Mots de la Famille -->
+    <section id="livre-dor" class="max-w-6xl mx-auto px-4 sm:px-8 pt-10">
+      <div class="text-center mb-8">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-amber-400/15 border border-amber-300/35 text-amber-300 text-xs sm:text-sm uppercase tracking-[0.18em] font-bold">
+          Livre d’Or Familial
+        </span>
+        <h2 class="font-serif text-3xl sm:text-5xl text-white mt-3">
+          💌 Le Mur des Petits Mots de la Famille
+        </h2>
+        <p class="mt-3 text-lg sm:text-xl text-champagne-100/85 max-w-2xl mx-auto">
+          Laissez un petit mot doux, un souvenir ou vos vœux 2027 pour <span class="font-semibold text-amber-300 cfg-name">Papi</span> !
+        </p>
+      </div>
+
+      <!-- Formulaire convivial pour écrire et signer un petit mot -->
+      <div class="max-w-3xl mx-auto mb-12 bg-midnight-800/90 backdrop-blur-md border border-amber-300/35 rounded-3xl p-6 sm:p-8 shadow-2xl">
+        <h3 class="font-serif text-2xl sm:text-3xl text-amber-200 mb-5 flex items-center gap-2.5">
+          <span>✍️</span>
+          <span>Écrire un petit mot pour <span class="cfg-name">Papi</span></span>
+        </h3>
+
+        <form id="guestbook-form" class="space-y-5">
+          <!-- Champ Message -->
+          <div>
+            <label for="wish-message" class="block text-base sm:text-lg font-semibold text-champagne-100 mb-2">
+              Votre vœu ou message affectueux :
+            </label>
+            <textarea
+              id="wish-message"
+              rows="3"
+              required
+              maxlength="600"
+              placeholder="Ex : Joyeux anniversaire Papi et très belle année 2027 ! Merci pour ta gentillesse et tous nos beaux souvenirs..."
+              class="w-full rounded-2xl bg-midnight-950/90 border border-amber-200/30 px-4 py-3.5 text-lg text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-400 leading-relaxed"
+            ></textarea>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <!-- Champ Prénom / Signature -->
+            <div>
+              <label for="wish-author" class="block text-base sm:text-lg font-semibold text-champagne-100 mb-2">
+                De la part de (prénom / signature) :
+              </label>
+              <input
+                id="wish-author"
+                type="text"
+                required
+                maxlength="60"
+                placeholder="Ex : Lucas, Emma & toute la tribu"
+                class="w-full rounded-2xl bg-midnight-950/90 border border-amber-200/30 px-4 py-3.5 text-lg text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-400"
+              />
+            </div>
+
+            <!-- Choix de la petite icône / emoji affectueux -->
+            <div>
+              <span class="block text-base sm:text-lg font-semibold text-champagne-100 mb-2">
+                Choisir un petit symbole :
+              </span>
+              <div class="flex items-center gap-2.5 flex-wrap" id="emoji-picker" role="radiogroup" aria-label="Choisir une icône affectueuse">
+                <button type="button" data-emoji="❤️" onclick="selectWishEmoji('❤️')" class="emoji-choice w-12 h-12 rounded-2xl text-2xl flex items-center justify-center bg-amber-400/25 border-2 border-amber-300 scale-105 transition">❤️</button>
+                <button type="button" data-emoji="🥂" onclick="selectWishEmoji('🥂')" class="emoji-choice w-12 h-12 rounded-2xl text-2xl flex items-center justify-center bg-midnight-950/80 border border-white/15 hover:border-amber-300/60 transition">🥂</button>
+                <button type="button" data-emoji="🎂" onclick="selectWishEmoji('🎂')" class="emoji-choice w-12 h-12 rounded-2xl text-2xl flex items-center justify-center bg-midnight-950/80 border border-white/15 hover:border-amber-300/60 transition">🎂</button>
+                <button type="button" data-emoji="✨" onclick="selectWishEmoji('✨')" class="emoji-choice w-12 h-12 rounded-2xl text-2xl flex items-center justify-center bg-midnight-950/80 border border-white/15 hover:border-amber-300/60 transition">✨</button>
+                <button type="button" data-emoji="🌟" onclick="selectWishEmoji('🌟')" class="emoji-choice w-12 h-12 rounded-2xl text-2xl flex items-center justify-center bg-midnight-950/80 border border-white/15 hover:border-amber-300/60 transition">🌟</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bouton Publier & Notification douce -->
+          <div class="pt-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <p id="storage-status-badge" class="text-sm text-champagne-200/75">
+              ✨ Vos messages s’affichent immédiatement sur le mur de Papi.
+            </p>
+
+            <button
+              type="submit"
+              id="publish-wish-btn"
+              class="px-7 py-4 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 text-midnight-950 font-extrabold text-lg shadow-lg shadow-amber-500/20 hover:brightness-105 active:scale-95 transition shrink-0"
+            >
+              💌 Publier mon petit mot
+            </button>
+          </div>
+
+          <!-- Confirmation visuelle sans alert() -->
+          <div id="wish-feedback" class="hidden p-4 rounded-2xl bg-emerald-500/20 border border-emerald-400/50 text-emerald-100 text-base sm:text-lg font-medium text-center">
+            🎉 Merci ! Votre petit mot pour Papi vient d’être ajouté au mur !
+          </div>
+        </form>
+      </div>
+
+      <!-- Grille des Petits Mots publiés (grande lisibilité pour Papi) -->
+      <div id="wishes-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rempli dynamiquement par JavaScript (Firestore ou sauvegarde locale + exemples) -->
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===================================================================== -->
+  <!-- ONGLET 2 : CARTE POSTALE CHALEUREUSE & GALERIE 4 POLAROIDS            -->
+  <!-- ===================================================================== -->
+  <main id="panel-tab-2" class="hidden relative z-10 tab-fade pb-20">
+
+    <!-- 1. Grande Carte Postale Crème & Dorée ultra-lisible pour Papi -->
+    <section class="max-w-4xl mx-auto px-4 sm:px-8 pt-4 pb-12">
+      <div class="bg-champagne-50 text-stone-900 rounded-3xl shadow-2xl border-4 border-champagne-300 overflow-hidden">
+
+        <!-- En-tête de la carte postale avec timbre souvenir -->
+        <div class="bg-gradient-to-r from-champagne-100 via-champagne-50 to-amber-50 p-6 sm:p-10 border-b-2 border-dashed border-champagne-300">
+          <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-6">
+            <div>
+              <span class="inline-block px-4 py-1.5 rounded-full bg-amber-800 text-amber-50 text-sm sm:text-base font-bold tracking-wide mb-4">
+                📮 Carte Postale Spéciale • Janvier <span class="cfg-year">2027</span>
+              </span>
+              <h2 class="font-serif text-3xl sm:text-5xl text-stone-900 leading-tight">
+                Pour notre cher <span class="text-amber-800 cfg-name">Papi</span>
+              </h2>
+              <p class="mt-2 text-lg sm:text-xl text-stone-600 font-medium">
+                À conserver précieusement avec tous nos sourires
+              </p>
+            </div>
+
+            <!-- Timbre postal commémoratif -->
+            <div class="self-start sm:self-auto shrink-0 bg-white p-3 rounded-2xl border-2 border-dashed border-amber-700/50 shadow-md text-center w-32 rotate-2">
+              <div class="bg-amber-50 rounded-xl py-2.5 px-2 border border-amber-200">
+                <div class="text-3xl">🎂</div>
+                <div class="font-serif font-bold text-amber-900 text-base mt-1 cfg-year">2027</div>
+                <div class="text-xs font-bold uppercase tracking-wider text-amber-700 mt-0.5 cfg-age">80 ans</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Corps de la carte postale : grande police confortable et contrastée -->
+        <div class="p-7 sm:p-12 bg-champagne-50">
+          <p class="font-hand text-4xl sm:text-5xl text-amber-900 mb-6">
+            Mon très cher <span class="cfg-name">Papi</span>,
+          </p>
+
+          <div class="space-y-6 text-xl sm:text-2xl text-stone-800 leading-relaxed">
+            <p>
+              En ce tout début d’année <strong class="text-stone-950 cfg-year">2027</strong>, nous voulions t’envoyer cette carte un peu spéciale pour te souhaiter à la fois une <strong>merveilleuse nouvelle année</strong> et un <strong>très joyeux anniversaire pour tes <span class="cfg-age">80 ans</span></strong> !
+            </p>
+
+            <p>
+              Tu es le cœur et la mémoire de notre famille. Nos cafés partagés, nos grandes discussions, ta bienveillance et ton sourire font de chaque moment passé à tes côtés un vrai bonheur.
+            </p>
+
+            <p class="p-6 rounded-2xl bg-amber-100/70 border-l-4 border-amber-700 text-stone-900 font-medium">
+              🌟 Nous te souhaitons une excellente santé, une année douce et lumineuse, et encore une multitude de repas joyeux tous réunis autour de toi !
+            </p>
+          </div>
+
+          <div class="mt-9 pt-7 border-t border-champagne-300 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <span class="text-lg sm:text-xl text-stone-600">On t’embrasse bien fort,</span>
+            <span class="font-hand text-4xl sm:text-5xl text-amber-900 cfg-signature">
+              Toute ta famille qui t'aime très fort
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 2. Galerie des 4 Photos Souvenirs façon Polaroid (cliquables en Lightbox) -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-8 py-6">
+      <div class="text-center mb-10">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-amber-400/15 border border-amber-300/35 text-amber-300 text-xs sm:text-sm uppercase tracking-[0.18em] font-bold">
+          Album Souvenirs
+        </span>
+        <h2 class="font-serif text-3xl sm:text-5xl text-white mt-3">
+          📸 Nos Instants Précieux avec Toi
+        </h2>
+        <p class="mt-3 text-lg sm:text-xl text-champagne-100/85">
+          Clique sur une photo pour l’agrandir en grand format confortable
+        </p>
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- 🖼️ VOS 4 PHOTOS SOUVENIRS À PERSONNALISER TRÈS FACILEMENT         -->
+      <!-- Pour mettre vos propres photos :                                  -->
+      <!-- Remplacez simplement le lien dans src="..." de chaque <img>       -->
+      <!-- Exemple : src="photos/papi-cafe.jpg" ou une adresse d'image web.  -->
+      <!-- ================================================================= -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 items-start">
+
+        <!-- POLAROID 1 -->
+        <figure
+          onclick="openLightbox(0)"
+          style="transform: rotate(-2.2deg);"
+          class="polaroid-card cursor-pointer bg-champagne-50 p-4 pb-6 rounded-2xl shadow-2xl border-2 border-champagne-200 text-stone-900"
+        >
+          <div class="aspect-square rounded-xl overflow-hidden bg-amber-100 relative">
+            <!-- PHOTO 1 : Remplacez src="..." ci-dessous par votre photo (ex: src="photos/photo1.jpg") -->
+            <img
+              id="polaroid-img-0"
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x600/FAF4E6/78350F?text=Photo+1+%3A+Nos+Caf%C3%A9s';"
+              alt="Nos cafés, nos discussions..."
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <figcaption id="polaroid-cap-0" class="font-hand text-3xl text-center text-stone-900 mt-4 leading-snug">
+            Nos cafés, nos discussions...
+          </figcaption>
+        </figure>
+
+        <!-- POLAROID 2 -->
+        <figure
+          onclick="openLightbox(1)"
+          style="transform: rotate(1.8deg);"
+          class="polaroid-card cursor-pointer bg-champagne-50 p-4 pb-6 rounded-2xl shadow-2xl border-2 border-champagne-200 text-stone-900"
+        >
+          <div class="aspect-square rounded-xl overflow-hidden bg-amber-100 relative">
+            <!-- PHOTO 2 : Remplacez src="..." ci-dessous par votre photo (ex: src="photos/photo2.jpg") -->
+            <img
+              id="polaroid-img-1"
+              src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x600/FAF4E6/78350F?text=Photo+2+%3A+En+Famille';"
+              alt="Toujours réunis autour de toi"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <figcaption id="polaroid-cap-1" class="font-hand text-3xl text-center text-stone-900 mt-4 leading-snug">
+            Toujours réunis autour de toi
+          </figcaption>
+        </figure>
+
+        <!-- POLAROID 3 -->
+        <figure
+          onclick="openLightbox(2)"
+          style="transform: rotate(-1.6deg);"
+          class="polaroid-card cursor-pointer bg-champagne-50 p-4 pb-6 rounded-2xl shadow-2xl border-2 border-champagne-200 text-stone-900"
+        >
+          <div class="aspect-square rounded-xl overflow-hidden bg-amber-100 relative">
+            <!-- PHOTO 3 : Remplacez src="..." ci-dessous par votre photo (ex: src="photos/photo3.jpg") -->
+            <img
+              id="polaroid-img-2"
+              src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=800&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x600/FAF4E6/78350F?text=Photo+3+%3A+Joyeux+80+ans';"
+              alt="Joyeux 80 ans Papi !"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <figcaption id="polaroid-cap-2" class="font-hand text-3xl text-center text-stone-900 mt-4 leading-snug">
+            Joyeux <span class="cfg-age">80 ans</span> <span class="cfg-name">Papi</span> !
+          </figcaption>
+        </figure>
+
+        <!-- POLAROID 4 -->
+        <figure
+          onclick="openLightbox(3)"
+          style="transform: rotate(2.1deg);"
+          class="polaroid-card cursor-pointer bg-champagne-50 p-4 pb-6 rounded-2xl shadow-2xl border-2 border-champagne-200 text-stone-900"
+        >
+          <div class="aspect-square rounded-xl overflow-hidden bg-amber-100 relative">
+            <!-- PHOTO 4 : Remplacez src="..." ci-dessous par votre photo (ex: src="photos/photo4.jpg") -->
+            <img
+              id="polaroid-img-3"
+              src="https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&w=800&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x600/FAF4E6/78350F?text=Photo+4+%3A+Vive+2027';"
+              alt="En route pour une belle année 2027 ensemble"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <figcaption id="polaroid-cap-3" class="font-hand text-3xl text-center text-stone-900 mt-4 leading-snug">
+            En route pour une belle année <span class="cfg-year">2027</span> ensemble
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===================================================================== -->
+  <!-- LIGHTBOX CONFORTABLE POUR AGRANDIR LES PHOTOS POLAROID                -->
+  <!-- ===================================================================== -->
+  <div
+    id="photo-lightbox"
+    onclick="closeLightboxOnBackdrop(event)"
+    class="hidden fixed inset-0 z-50 bg-midnight-950/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-8"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Photo souvenir agrandie"
+  >
+    <div class="relative max-w-3xl w-full bg-champagne-50 text-stone-900 rounded-3xl p-4 sm:p-6 shadow-2xl border-4 border-champagne-200">
+      <button
+        type="button"
+        onclick="closeLightbox()"
+        class="absolute -top-4 -right-3 sm:-top-5 sm:-right-5 w-12 h-12 rounded-full bg-amber-400 text-midnight-950 font-extrabold text-xl shadow-lg hover:bg-amber-300 transition flex items-center justify-center"
+        aria-label="Fermer l'image agrandie"
+      >
+        ✕
+      </button>
+
+      <div class="rounded-2xl overflow-hidden bg-stone-200 max-h-[68vh] flex items-center justify-center">
+        <img id="lightbox-img" src="" alt="" class="w-full h-full max-h-[68vh] object-contain" />
+      </div>
+
+      <div class="mt-5 flex items-center justify-between gap-4">
+        <button
+          type="button"
+          onclick="stepLightbox(-1)"
+          class="px-4 py-2.5 rounded-xl bg-stone-200 hover:bg-stone-300 text-stone-900 font-bold text-base transition"
+        >
+          ← Précédente
+        </button>
+
+        <p id="lightbox-caption" class="font-hand text-3xl sm:text-4xl text-center text-amber-900 flex-1"></p>
+
+        <button
+          type="button"
+          onclick="stepLightbox(1)"
+          class="px-4 py-2.5 rounded-xl bg-stone-200 hover:bg-stone-300 text-stone-900 font-bold text-base transition"
+        >
+          Suivante →
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ===================================================================== -->
+  <!-- PIED DE PAGE                                                          -->
+  <!-- ===================================================================== -->
+  <footer class="relative z-10 border-t border-amber-300/15 py-8 text-center text-champagne-200/75 text-base sm:text-lg px-4">
+    ✨ Créé avec tout notre amour pour <strong class="text-amber-300 cfg-name">Papi</strong> • Merveilleuse Année <span class="cfg-year">2027</span> &amp; Joyeux <span class="cfg-age">80 ans</span> ✨
+  </footer>
+
+
+  <!-- ===================================================================== -->
+  <!-- SCRIPTS : MUSIQUE POLYPHONIQUE, FEUX D'ARTIFICE, ONGLETS & LIGHTBOX   -->
+  <!-- ===================================================================== -->
+  <script>
+    // ---------------------------------------------------------------------
+    // 1. Application de la configuration rapide (Surnom, Âge, Année)
+    // ---------------------------------------------------------------------
+    function applyCelebrationConfig() {
+      const cfg = window.CELEBRATION_CONFIG || {};
+      document.querySelectorAll('.cfg-name').forEach(el => el.textContent = cfg.surnomPapi || 'Papi');
+      document.querySelectorAll('.cfg-age').forEach(el => el.textContent = cfg.agePapi || '80 ans');
+      document.querySelectorAll('.cfg-year').forEach(el => el.textContent = cfg.annee || '2027');
+      document.querySelectorAll('.cfg-signature').forEach(el => el.textContent = cfg.signatureCarte || "Toute ta famille qui t'aime");
+    }
+
+    // ---------------------------------------------------------------------
+    // 2. Navigation entre les 2 grands onglets
+    // ---------------------------------------------------------------------
+    function switchMainTab(tabNumber) {
+      const p1 = document.getElementById('panel-tab-1');
+      const p2 = document.getElementById('panel-tab-2');
+      const b1 = document.getElementById('nav-tab-1');
+      const b2 = document.getElementById('nav-tab-2');
+
+      const activeClasses = 'flex-1 py-3.5 px-5 rounded-2xl font-bold text-base sm:text-lg transition-all duration-200 bg-gradient-to-r from-amber-400 to-yellow-300 text-midnight-950 shadow-md';
+      const inactiveClasses = 'flex-1 py-3.5 px-5 rounded-2xl font-bold text-base sm:text-lg transition-all duration-200 text-champagne-100 hover:bg-white/10';
+
+      if (tabNumber === 1) {
+        p2.classList.add('hidden');
+        p1.classList.remove('hidden');
+        p1.classList.remove('tab-fade');
+        void p1.offsetWidth;
+        p1.classList.add('tab-fade');
+        b1.className = activeClasses;
+        b2.className = inactiveClasses;
+      } else {
+        p1.classList.add('hidden');
+        p2.classList.remove('hidden');
+        p2.classList.remove('tab-fade');
+        void p2.offsetWidth;
+        p2.classList.add('tab-fade');
+        b2.className = activeClasses;
+        b1.className = inactiveClasses;
+      }
+    }
+
+    // ---------------------------------------------------------------------
+    // 3. Lecteur Musical Polyphonique "Happy Birthday / Joyeux Anniversaire"
+    //    Boîte à musique / piano doux avec accords (Web Audio API) + option MP3
+    // ---------------------------------------------------------------------
+    let audioCtx = null;
+    let isMusicPlaying = false;
+    let loopTimerId = null;
+    let scheduledOscillators = [];
+
+    // Partition complète de "Happy Birthday to You" en Fa Majeur (chaleureux et doux)
+    // Chaque événement contient la mélodie + les notes d'accompagnement (accords doux)
+    const BIRTHDAY_SCORE = [
+      // Phrase 1 : Joy-eux an-ni-ver-sai-re
+      { beat: 0.0,  dur: 0.65, mel: 261.63, chord: [] },                      // Do4
+      { beat: 0.7,  dur: 0.35, mel: 261.63, chord: [] },                      // Do4
+      { beat: 1.1,  dur: 0.95, mel: 293.66, chord: [174.61, 220.00] },        // Ré4 + Fa3/La3
+      { beat: 2.1,  dur: 0.95, mel: 261.63, chord: [174.61, 220.00] },        // Do4
+      { beat: 3.1,  dur: 0.95, mel: 349.23, chord: [174.61, 220.00, 261.63] },// Fa4
+      { beat: 4.1,  dur: 1.85, mel: 329.63, chord: [196.00, 261.63] },        // Mi4 + Accord Do
+
+      // Phrase 2 : Joy-eux an-ni-ver-sai-re
+      { beat: 6.1,  dur: 0.65, mel: 261.63, chord: [] },                      // Do4
+      { beat: 6.8,  dur: 0.35, mel: 261.63, chord: [] },                      // Do4
+      { beat: 7.2,  dur: 0.95, mel: 293.66, chord: [196.00, 233.08] },        // Ré4 + Solm/Do7
+      { beat: 8.2,  dur: 0.95, mel: 261.63, chord: [196.00, 233.08] },        // Do4
+      { beat: 9.2,  dur: 0.95, mel: 392.00, chord: [196.00, 261.63] },        // Sol4
+      { beat: 10.2, dur: 1.85, mel: 349.23, chord: [174.61, 220.00, 261.63] },// Fa4 + Accord Fa
+
+      // Phrase 3 : Joy-eux an-ni-ver-sai-re Pa-pi...
+      { beat: 12.2, dur: 0.65, mel: 261.63, chord: [] },                      // Do4
+      { beat: 12.9, dur: 0.35, mel: 261.63, chord: [] },                      // Do4
+      { beat: 13.3, dur: 0.95, mel: 523.25, chord: [174.61, 261.63, 349.23] },// Do5
+      { beat: 14.3, dur: 0.95, mel: 440.00, chord: [174.61, 261.63] },        // La4
+      { beat: 15.3, dur: 0.95, mel: 349.23, chord: [233.08, 293.66] },        // Fa4
+      { beat: 16.3, dur: 0.95, mel: 329.63, chord: [233.08, 293.66] },        // Mi4
+      { beat: 17.3, dur: 1.75, mel: 293.66, chord: [233.08, 349.23] },        // Ré4 + Sib Majeur
+
+      // Phrase 4 : Joy-eux an-ni-ver-sai-re !
+      { beat: 19.2, dur: 0.65, mel: 466.16, chord: [] },                      // Sib4
+      { beat: 19.9, dur: 0.35, mel: 466.16, chord: [] },                      // Sib4
+      { beat: 20.3, dur: 0.95, mel: 440.00, chord: [174.61, 261.63, 349.23] },// La4
+      { beat: 21.3, dur: 0.95, mel: 349.23, chord: [174.61, 261.63] },        // Fa4
+      { beat: 22.3, dur: 0.95, mel: 392.00, chord: [196.00, 261.63, 329.63] },// Sol4 + Do7
+      { beat: 23.3, dur: 2.40, mel: 349.23, chord: [174.61, 220.00, 261.63] } // Fa4 final chaleureux
+    ];
+
+    function playWarmNote(ctx, freq, startTime, duration, volume, isMelody) {
+      // Mélange doux fondamentale + harmonique boîte à musique / piano feutré
+      const oscMain = ctx.createOscillator();
+      const oscBell = ctx.createOscillator();
+      const gainNode = ctx.createGain();
+
+      oscMain.type = isMelody ? 'triangle' : 'sine';
+      oscMain.frequency.setValueAtTime(freq, startTime);
+
+      oscBell.type = 'sine';
+      oscBell.frequency.setValueAtTime(freq * 2, startTime);
+
+      const bellGain = ctx.createGain();
+      bellGain.gain.setValueAtTime(isMelody ? 0.12 : 0.03, startTime);
+
+      // Enveloppe douce type piano / célesta
+      gainNode.gain.setValueAtTime(0.0001, startTime);
+      gainNode.gain.linearRampToValueAtTime(volume, startTime + 0.035);
+      gainNode.gain.exponentialRampToValueAtTime(volume * 0.45, startTime + duration * 0.45);
+      gainNode.gain.exponentialRampToValueAtTime(0.0001, startTime + duration + 0.25);
+
+      oscMain.connect(gainNode);
+      oscBell.connect(bellGain);
+      bellGain.connect(gainNode);
+      gainNode.connect(ctx.destination);
+
+      oscMain.start(startTime);
+      oscBell.start(startTime);
+      oscMain.stop(startTime + duration + 0.3);
+      oscBell.stop(startTime + duration + 0.3);
+
+      scheduledOscillators.push(oscMain, oscBell);
+    }
+
+    function scheduleBirthdayLoop() {
+      if (!isMusicPlaying) return;
+
+      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContextClass) return;
+
+      if (!audioCtx || audioCtx.state === 'closed') {
+        audioCtx = new AudioContextClass();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+
+      const tempoScale = 0.56; // Vitesse douce et joyeuse (~107 BPM)
+      const baseTime = audioCtx.currentTime + 0.08;
+      scheduledOscillators = [];
+
+      BIRTHDAY_SCORE.forEach(item => {
+        const t = baseTime + item.beat * tempoScale;
+        const d = item.dur * tempoScale;
+
+        // Mélodie principale claire + octave cristalline légère
+        playWarmNote(audioCtx, item.mel, t, d, 0.20, true);
+        playWarmNote(audioCtx, item.mel * 2, t, d * 0.7, 0.035, false);
+
+        // Accords d'accompagnement doux
+        item.chord.forEach(cFreq => {
+          playWarmNote(audioCtx, cFreq, t, d * 1.15, 0.065, false);
+        });
+      });
+
+      const totalDurationMs = 26.6 * tempoScale * 1000;
+      loopTimerId = setTimeout(() => {
+        if (isMusicPlaying) {
+          scheduleBirthdayLoop();
+        }
+      }, totalDurationMs);
+    }
+
+    function updateMusicUI(playing) {
+      const label = document.getElementById('music-btn-label');
+      const eq = document.getElementById('music-equalizer');
+      if (playing) {
+        label.textContent = '⏸ Mettre en pause';
+        eq.classList.remove('hidden');
+        eq.classList.add('inline-flex');
+      } else {
+        label.textContent = '🎵 Écouter Joyeux Anniversaire';
+        eq.classList.add('hidden');
+        eq.classList.remove('inline-flex');
+      }
+    }
+
+    function stopBirthdayMusic() {
+      isMusicPlaying = false;
+      if (loopTimerId) {
+        clearTimeout(loopTimerId);
+        loopTimerId = null;
+      }
+
+      const customMp3 = document.getElementById('custom-birthday-mp3');
+      if (customMp3 && customMp3.getAttribute('src')) {
+        customMp3.pause();
+      }
+
+      scheduledOscillators.forEach(osc => {
+        try { osc.stop(); } catch (e) {}
+      });
+      scheduledOscillators = [];
+
+      if (audioCtx && audioCtx.state !== 'closed') {
+        audioCtx.close().catch(() => {});
+        audioCtx = null;
+      }
+      updateMusicUI(false);
+    }
+
+    function toggleBirthdayMusic() {
+      if (isMusicPlaying) {
+        stopBirthdayMusic();
+        return;
+      }
+
+      isMusicPlaying = true;
+      updateMusicUI(true);
+
+      // Si l'utilisateur a renseigné un fichier MP3 personnalisé dans <audio id="custom-birthday-mp3">
+      const customMp3 = document.getElementById('custom-birthday-mp3');
+      const customSrc = customMp3 ? customMp3.getAttribute('src') : '';
+      if (customSrc && customSrc.trim() !== '') {
+        customMp3.play().catch(() => {
+          // Si le MP3 échoue, bascule automatiquement sur la mélodie intégrée
+          scheduleBirthdayLoop();
+        });
+      } else {
+        scheduleBirthdayLoop();
+      }
+    }
+
+
+    // ---------------------------------------------------------------------
+    // 4. Animation Gâteau & Feux d'Artifice Dorés 2027
+    // ---------------------------------------------------------------------
+    const fwCanvas = document.getElementById('fireworks-canvas');
+    const fwCtx = fwCanvas.getContext('2d');
+    let fwParticles = [];
+    let fwAnimId = null;
+
+    function resizeFireworksCanvas() {
+      fwCanvas.width = window.innerWidth;
+      fwCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeFireworksCanvas);
+
+    function createSparkleBurst(x, y) {
+      const colors = ['#FDE68A', '#FBBF24', '#F59E0B', '#FFFBEB', '#FDBA74', '#93C5FD'];
+      const count = 54;
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.3;
+        const speed = 2.0 + Math.random() * 5.6;
+        fwParticles.push({
+          x,
+          y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 1.3,
+          alpha: 1,
+          size: 2.2 + Math.random() * 3.4,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          gravity: 0.06
+        });
+      }
+    }
+
+    function renderFireworks() {
+      fwCtx.clearRect(0, 0, fwCanvas.width, fwCanvas.height);
+      fwParticles = fwParticles.filter(p => p.alpha > 0.03);
+
+      for (const p of fwParticles) {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += p.gravity;
+        p.alpha *= 0.966;
+
+        fwCtx.save();
+        fwCtx.globalAlpha = p.alpha;
+        fwCtx.fillStyle = p.color;
+        fwCtx.beginPath();
+        fwCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        fwCtx.fill();
+        fwCtx.restore();
+      }
+
+      if (fwParticles.length > 0) {
+        fwAnimId = requestAnimationFrame(renderFireworks);
+      } else {
+        fwCtx.clearRect(0, 0, fwCanvas.width, fwCanvas.height);
+        fwAnimId = null;
+      }
+    }
+
+    function launchFireworksShow() {
+      resizeFireworksCanvas();
+      const w = fwCanvas.width;
+      const h = fwCanvas.height;
+
+      const sequence = [
+        { x: w * 0.25, y: h * 0.26, delay: 0 },
+        { x: w * 0.75, y: h * 0.24, delay: 220 },
+        { x: w * 0.50, y: h * 0.20, delay: 440 },
+        { x: w * 0.34, y: h * 0.35, delay: 680 },
+        { x: w * 0.66, y: h * 0.33, delay: 900 }
+      ];
+
+      sequence.forEach(b => {
+        setTimeout(() => {
+          createSparkleBurst(b.x, b.y);
+          if (!fwAnimId) {
+            renderFireworks();
+          }
+        }, b.delay);
+      });
+    }
+
+    function blowCandlesAndCelebrate() {
+      document.getElementById('cake-flames').classList.add('hidden');
+      document.getElementById('cake-smoke').classList.remove('hidden');
+      document.getElementById('wish-revealed-banner').classList.remove('hidden');
+      document.getElementById('relight-btn').classList.remove('hidden');
+
+      launchFireworksShow();
+
+      // Lance doucement la musique si elle n'était pas encore en route
+      if (!isMusicPlaying) {
+        toggleBirthdayMusic();
+      }
+    }
+
+    function relightCandles() {
+      document.getElementById('cake-flames').classList.remove('hidden');
+      document.getElementById('cake-smoke').classList.add('hidden');
+      document.getElementById('wish-revealed-banner').classList.add('hidden');
+      document.getElementById('relight-btn').classList.add('hidden');
+    }
+
+
+    // ---------------------------------------------------------------------
+    // 5. Sélecteur d'icône affectueuse du formulaire Livre d'or
+    // ---------------------------------------------------------------------
+    window.selectedWishEmoji = '❤️';
+
+    function selectWishEmoji(emoji) {
+      window.selectedWishEmoji = emoji;
+      document.querySelectorAll('.emoji-choice').forEach(btn => {
+        if (btn.getAttribute('data-emoji') === emoji) {
+          btn.className = 'emoji-choice w-12 h-12 rounded-2xl text-2xl flex items-center justify-center bg-amber-400/25 border-2 border-amber-300 scale-105 transition';
+        } else {
+          btn.className = 'emoji-choice w-12 h-12 rounded-2xl text-2xl flex items-center justify-center bg-midnight-950/80 border border-white/15 hover:border-amber-300/60 transition';
+        }
+      });
+    }
+
+
+    // ---------------------------------------------------------------------
+    // 6. Lightbox confortable pour les 4 photos Polaroid
+    // ---------------------------------------------------------------------
+    let currentPhotoIdx = 0;
+
+    function updateLightboxContent() {
+      const imgEl = document.getElementById('polaroid-img-' + currentPhotoIdx);
+      const capEl = document.getElementById('polaroid-cap-' + currentPhotoIdx);
+      if (!imgEl || !capEl) return;
+
+      const lbImg = document.getElementById('lightbox-img');
+      const lbCap = document.getElementById('lightbox-caption');
+      lbImg.src = imgEl.src;
+      lbImg.alt = imgEl.alt;
+      lbCap.textContent = capEl.textContent.trim();
+    }
+
+    function openLightbox(index) {
+      currentPhotoIdx = index;
+      updateLightboxContent();
+      document.getElementById('photo-lightbox').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('photo-lightbox').classList.add('hidden');
+    }
+
+    function closeLightboxOnBackdrop(event) {
+      if (event.target.id === 'photo-lightbox') {
+        closeLightbox();
+      }
+    }
+
+    function stepLightbox(direction) {
+      currentPhotoIdx = (currentPhotoIdx + direction + 4) % 4;
+      updateLightboxContent();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const lb = document.getElementById('photo-lightbox');
+      if (lb.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') stepLightbox(1);
+      if (e.key === 'ArrowLeft') stepLightbox(-1);
+    });
+  </script>
+
+
+  <!-- ===================================================================== -->
+  <!-- MODULE LIVRE D'OR : TEMPS RÉEL FIRESTORE + FALLBACK LOCALSTORAGE      -->
+  <!-- ===================================================================== -->
+  <script type="module">
+    const cfg = window.CELEBRATION_CONFIG || {};
+    const surnom = cfg.surnomPapi || 'Papi';
+    const age = cfg.agePapi || '80 ans';
+    const annee = cfg.annee || '2027';
+
+    // Messages chaleureux pré-affichés si le mur n'a pas encore reçu de messages
+    const DEFAULT_WISHES = [
+      {
+        id: 'sample-1',
+        message: `Très belle année ${annee} et surtout un merveilleux anniversaire pour tes ${age} ${surnom} ! Merci pour ta douceur, ton humour et toutes tes belles histoires qui réunissent la famille.`,
+        author: 'Tes petits-enfants',
+        emoji: '❤️',
+        createdAt: 1735689600000
+      },
+      {
+        id: 'sample-2',
+        message: `Quel bonheur de lever notre verre à tes ${age} en même temps que la nouvelle année ${annee} ! On te souhaite une santé en or et plein de doux moments ensemble.`,
+        author: 'Tes enfants',
+        emoji: '🥂',
+        createdAt: 1735689500000
+      },
+      {
+        id: 'sample-3',
+        message: `Prépare le café ${surnom}, en ${annee} on vient encore plus souvent partager de bons gâteaux et discuter avec toi ! On t’embrasse très fort !`,
+        author: 'Toute la famille',
+        emoji: '🎂',
+        createdAt: 1735689400000
+      }
+    ];
+
+    const LOCAL_STORAGE_KEY = 'papi_celebration_2027_wishes_v1';
+    let useFirestoreMode = false;
+    let firestoreDb = null;
+    let firestoreAuth = null;
+    let firestoreFns = null;
+    let currentAppId = 'papi-celebration-2027';
+
+    // Rendu sécurisé et très lisible des cartes sur le mur
+    function renderWishesWall(wishesList) {
+      const grid = document.getElementById('wishes-grid');
+      if (!grid) return;
+
+      grid.innerHTML = '';
+
+      const listToDisplay = (Array.isArray(wishesList) && wishesList.length > 0)
+        ? wishesList
+        : DEFAULT_WISHES;
+
+      // Tri du plus récent au plus ancien en mémoire
+      const sorted = [...listToDisplay].sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+
+      sorted.forEach(item => {
+        const card = document.createElement('article');
+        card.className = 'bg-midnight-800/90 border border-amber-300/30 rounded-3xl p-6 sm:p-7 shadow-xl flex flex-col justify-between hover:border-amber-300/60 transition';
+
+        const topRow = document.createElement('div');
+        topRow.className = 'flex items-center justify-between mb-4';
+
+        const badge = document.createElement('span');
+        badge.className = 'text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-400/15 text-amber-200';
+        badge.textContent = `Vœux ${annee}`;
+
+        const icon = document.createElement('span');
+        icon.className = 'text-3xl';
+        icon.textContent = item.emoji || '❤️';
+
+        topRow.appendChild(badge);
+        topRow.appendChild(icon);
+
+        const text = document.createElement('p');
+        text.className = 'text-xl text-champagne-50 leading-relaxed whitespace-pre-line';
+        text.textContent = `« ${item.message} »`;
+
+        const footer = document.createElement('div');
+        footer.className = 'mt-6 pt-4 border-t border-white/10 flex items-center justify-between gap-2';
+
+        const authorLabel = document.createElement('span');
+        authorLabel.className = 'font-hand text-3xl text-amber-300';
+        authorLabel.textContent = `— ${item.author}`;
+
+        footer.appendChild(authorLabel);
+
+        card.appendChild(topRow);
+        card.appendChild(text);
+        card.appendChild(footer);
+        grid.appendChild(card);
+      });
+    }
+
+    // Lecture / Écriture en fallback localStorage (si ouvert localement sans Firebase)
+    function loadLocalWishes() {
+      try {
+        const raw = window.localStorage.getItem(LOCAL_STORAGE_KEY);
+        if (!raw) return [...DEFAULT_WISHES];
+        const parsed = JSON.parse(raw);
+        return Array.isArray(parsed) && parsed.length > 0 ? parsed : [...DEFAULT_WISHES];
+      } catch (err) {
+        return [...DEFAULT_WISHES];
+      }
+    }
+
+    function saveLocalWish(newWish) {
+      try {
+        const current = loadLocalWishes();
+        current.unshift(newWish);
+        window.localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(current));
+        renderWishesWall(current);
+      } catch (err) {
+        DEFAULT_WISHES.unshift(newWish);
+        renderWishesWall(DEFAULT_WISHES);
+      }
+    }
+
+    // Initialisation intelligente : Firestore en temps réel si configuré, sinon fallback localStorage
+    async function initGuestbookStorage() {
+      const statusBadge = document.getElementById('storage-status-badge');
+      const hasEnvFirebase = typeof __firebase_config !== 'undefined' && __firebase_config;
+
+      if (hasEnvFirebase) {
+        try {
+          const [{ initializeApp }, authMod, fsMod] = await Promise.all([
+            import('https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js'),
+            import('https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js'),
+            import('https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js')
+          ]);
+
+          const firebaseConfig = JSON.parse(__firebase_config);
+          currentAppId = typeof __app_id !== 'undefined' && __app_id ? __app_id : 'papi-celebration-2027';
+
+          const app = initializeApp(firebaseConfig);
+          firestoreAuth = authMod.getAuth(app);
+          firestoreDb = fsMod.getFirestore(app);
+          firestoreFns = fsMod;
+
+          // Règle d'authentification préalable obligatoire avant toute requête Firestore
+          if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+            await authMod.signInWithCustomToken(firestoreAuth, __initial_auth_token);
+          } else {
+            await authMod.signInAnonymously(firestoreAuth);
+          }
+
+          if (firestoreAuth.currentUser) {
+            const wishesCol = fsMod.collection(
+              firestoreDb,
+              'artifacts',
+              currentAppId,
+              'public',
+              'data',
+              'papi_wishes_2027'
+            );
+
+            fsMod.onSnapshot(
+              wishesCol,
+              (snapshot) => {
+                useFirestoreMode = true;
+                if (statusBadge) {
+                  statusBadge.textContent = '🌐 Mur partagé en direct : tous vos proches voient les petits mots en temps réel.';
+                }
+                const docs = [];
+                snapshot.forEach(d => {
+                  docs.push({ id: d.id, ...d.data() });
+                });
+                // Si la collection partagée est encore vide, on affiche les exemples chaleureux + les nouveaux mots
+                if (docs.length === 0) {
+                  renderWishesWall(DEFAULT_WISHES);
+                } else {
+                  renderWishesWall([...docs, ...DEFAULT_WISHES]);
+                }
+              },
+              () => {
+                // En cas d'erreur réseau/permissions, fallback transparent sur localStorage
+                useFirestoreMode = false;
+                renderWishesWall(loadLocalWishes());
+              }
+            );
+            return;
+          }
+        } catch (err) {
+          useFirestoreMode = false;
+        }
+      }
+
+      // Mode local autonome (ex: fichier index.html ouvert directement sur un ordinateur)
+      useFirestoreMode = false;
+      renderWishesWall(loadLocalWishes());
+    }
+
+    // Soumission d'un nouveau petit mot
+    const form = document.getElementById('guestbook-form');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const msgInput = document.getElementById('wish-message');
+      const authorInput = document.getElementById('wish-author');
+      const submitBtn = document.getElementById('publish-wish-btn');
+      const feedback = document.getElementById('wish-feedback');
+
+      const message = msgInput.value.trim();
+      const author = authorInput.value.trim();
+      const emoji = window.selectedWishEmoji || '❤️';
+
+      if (!message || !author) return;
+
+      submitBtn.disabled = true;
+      submitBtn.classList.add('opacity-70');
+
+      const newWish = {
+        message,
+        author,
+        emoji,
+        createdAt: Date.now(),
+        senderUid: firestoreAuth?.currentUser?.uid || 'famille'
+      };
+
+      try {
+        if (useFirestoreMode && firestoreDb && firestoreAuth?.currentUser && firestoreFns) {
+          const wishesCol = firestoreFns.collection(
+            firestoreDb,
+            'artifacts',
+            currentAppId,
+            'public',
+            'data',
+            'papi_wishes_2027'
+          );
+          await firestoreFns.addDoc(wishesCol, newWish);
+        } else {
+          saveLocalWish(newWish);
+        }
+
+        msgInput.value = '';
+        authorInput.value = '';
+
+        // Petite pluie d'étincelles festive à la publication
+        if (typeof launchFireworksShow === 'function') {
+          launchFireworksShow();
+        }
+
+        feedback.classList.remove('hidden');
+        setTimeout(() => {
+          feedback.classList.add('hidden');
+        }, 4500);
+      } catch (err) {
+        saveLocalWish(newWish);
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-70');
+      }
+    });
+
+    // Démarrage au chargement complet
+    window.addEventListener('DOMContentLoaded', () => {
+      applyCelebrationConfig();
+      resizeFireworksCanvas();
+      initGuestbookStorage();
+    });
+  </script>
+</body>
+</html>
