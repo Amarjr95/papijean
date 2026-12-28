@@ -149,7 +149,7 @@
   <script>
     window.CELEBRATION_CONFIG = {
       surnomPapi: "Papi",          // Ex: "Papi", "Papi Jean", "Grand-Père"
-      agePapi: "80 ans",           // Ex: "80 ans", "82 ans"
+      agePapi: "28 decembre",           // Ex: "28 decembre", "82 ans"
       annee: "2027",               // Année célébrée
       signatureCarte: "Toute ta famille qui t'aime très fort"
     };
@@ -222,7 +222,7 @@
     <div class="inline-flex flex-wrap items-center justify-center gap-2 px-5 py-2 rounded-full bg-amber-400/15 border border-amber-300/40 text-amber-200 text-sm sm:text-base font-semibold mb-6 shadow-sm">
       <span>🎆 Grande Célébration Spéciale <span class="cfg-year">2027</span></span>
       <span class="text-amber-400">•</span>
-      <span>🎂 <span class="cfg-age">80 ans</span></span>
+      <span>🎂 <span class="cfg-age">28 decembre</span></span>
     </div>
 
     <!-- Grand Titre très lisible -->
@@ -268,7 +268,7 @@
       <div class="bg-midnight-800/85 backdrop-blur-md border border-amber-300/30 rounded-3xl p-6 sm:p-10 shadow-2xl text-center">
 
         <p class="text-amber-200 text-lg sm:text-xl font-medium mb-3">
-          ✨ Fais un beau vœu pour tes <strong class="text-amber-300 cfg-age">80 ans</strong> et souffle les bougies :
+          ✨ Fais un beau vœu pour tes <strong class="text-amber-300 cfg-age"></strong> et souffle les bougies :
         </p>
 
         <!-- Gâteau SVG animé (cliquable directement aussi) -->
@@ -353,7 +353,7 @@
             Joyeux Anniversaire <span class="cfg-name">Papi</span> &amp; Vive <span class="cfg-year">2027</span> !
           </h2>
           <p class="mt-3 text-lg sm:text-xl text-champagne-50 leading-relaxed max-w-2xl mx-auto">
-            Toute la famille lève son verre à ta santé pour tes <strong class="text-amber-300 cfg-age">80 ans</strong> ! Que cette nouvelle année t’apporte douceur, joie, belles promenades et plein de moments heureux entouré de nous tous.
+            Toute la famille lève son verre à ta santé pour tes <strong class="text-amber-300 cfg-age">28 decembre</strong> ! Que cette nouvelle année t’apporte douceur, joie, belles promenades et plein de moments heureux entouré de nous tous.
           </p>
         </div>
       </div>
@@ -488,7 +488,7 @@
               <div class="bg-amber-50 rounded-xl py-2.5 px-2 border border-amber-200">
                 <div class="text-3xl">🎂</div>
                 <div class="font-serif font-bold text-amber-900 text-base mt-1 cfg-year">2027</div>
-                <div class="text-xs font-bold uppercase tracking-wider text-amber-700 mt-0.5 cfg-age">80 ans</div>
+                <div class="text-xs font-bold uppercase tracking-wider text-amber-700 mt-0.5 cfg-age">28 decembre</div>
               </div>
             </div>
           </div>
@@ -502,7 +502,7 @@
 
           <div class="space-y-6 text-xl sm:text-2xl text-stone-800 leading-relaxed">
             <p>
-              En ce tout début d’année <strong class="text-stone-950 cfg-year">2027</strong>, nous voulions t’envoyer cette carte un peu spéciale pour te souhaiter à la fois une <strong>merveilleuse nouvelle année</strong> et un <strong>très joyeux anniversaire pour tes <span class="cfg-age">80 ans</span></strong> !
+              En ce tout début d’année <strong class="text-stone-950 cfg-year">2027</strong>, nous voulions t’envoyer cette carte un peu spéciale pour te souhaiter à la fois une <strong>merveilleuse nouvelle année</strong> et un <strong>très joyeux anniversaire pour tes <span class="cfg-age">28 decembre</span></strong> !
             </p>
 
             <p>
@@ -607,7 +607,7 @@
             />
           </div>
           <figcaption id="polaroid-cap-2" class="font-hand text-3xl text-center text-stone-900 mt-4 leading-snug">
-            Joyeux <span class="cfg-age">80 ans</span> <span class="cfg-name">Papi</span> !
+            Joyeux <span class="cfg-age">28 decembre</span> <span class="cfg-name">Papi</span> !
           </figcaption>
         </figure>
 
@@ -690,7 +690,7 @@
   <!-- PIED DE PAGE                                                          -->
   <!-- ===================================================================== -->
   <footer class="relative z-10 border-t border-amber-300/15 py-8 text-center text-champagne-200/75 text-base sm:text-lg px-4">
-    ✨ Créé avec tout notre amour pour <strong class="text-amber-300 cfg-name">Papi</strong> • Merveilleuse Année <span class="cfg-year">2027</span> &amp; Joyeux <span class="cfg-age">80 ans</span> ✨
+    ✨ Créé avec tout notre amour pour <strong class="text-amber-300 cfg-name">Papi</strong> • Merveilleuse Année <span class="cfg-year">2027</span> &amp; Joyeux <span class="cfg-age">28 decembre</span> ✨
   </footer>
 
 
@@ -704,7 +704,7 @@
     function applyCelebrationConfig() {
       const cfg = window.CELEBRATION_CONFIG || {};
       document.querySelectorAll('.cfg-name').forEach(el => el.textContent = cfg.surnomPapi || 'Papi');
-      document.querySelectorAll('.cfg-age').forEach(el => el.textContent = cfg.agePapi || '80 ans');
+      document.querySelectorAll('.cfg-age').forEach(el => el.textContent = cfg.agePapi || '28 decembre');
       document.querySelectorAll('.cfg-year').forEach(el => el.textContent = cfg.annee || '2027');
       document.querySelectorAll('.cfg-signature').forEach(el => el.textContent = cfg.signatureCarte || "Toute ta famille qui t'aime");
     }
@@ -1096,7 +1096,7 @@
   <script type="module">
     const cfg = window.CELEBRATION_CONFIG || {};
     const surnom = cfg.surnomPapi || 'Papi';
-    const age = cfg.agePapi || '80 ans';
+    const age = cfg.agePapi || '28 decembre';
     const annee = cfg.annee || '2027';
 
     // Messages chaleureux pré-affichés si le mur n'a pas encore reçu de messages
